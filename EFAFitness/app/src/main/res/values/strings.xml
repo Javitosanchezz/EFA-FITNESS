@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">EFA FITNESS</string>
+    <string name="home_title">EFA Fitness</string>
+    <string name="button_activities">Actividades deportivas</string>
+    <string name="button_location">Ubicación actual</string>
+    <string name="button_about">Acerca de</string>
+    <string name="activities_title">Actividades deportivas</string>
+    <string name="activity_yoga">Yoga</string>
+    <string name="description_yoga">Sesión de movilidad, respiración y relajación.</string>
+    <string name="category_yoga">Categoría: Flexibilidad</string>
+    <string name="activity_spinning">Spinning</string>
+    <string name="description_spinning">Entrenamiento de ciclismo en bicicleta estática.</string>
+    <string name="category_spinning">Categoría: Cardio</string>
+    <string name="activity_functional">Entrenamiento funcional</string>
+    <string name="description_functional">Ejercicios de fuerza y coordinación de todo el cuerpo.</string>
+    <string name="category_functional">Categoría: Fuerza</string>
+    <string name="toast_activity_selected">Has pulsado: %1$s</string>
+    <string name="location_title">Ubicación actual</string>
+    <string name="location_button">Obtener mi ubicación</string>
+    <string name="location_initial">Pulsa el botón para solicitar la ubicación.</string>
+    <string name="location_waiting">Solicitando ubicación...</string>
+    <string name="location_denied">Permiso de ubicación denegado.</string>
+    <string name="location_disabled">Activa la ubicación del dispositivo e inténtalo de nuevo.</string>
+    <string name="location_unavailable">No se pudo obtener la ubicación.</string>
+    <string name="location_success">Ubicación obtenida.</string>
+    <string name="location_latitude">Latitud: %1$.6f</string>
+    <string name="location_longitude">Longitud: %1$.6f</string>
+    <string name="about_title">Acerca de EFA Fitness</string>
+    <string name="about_app_name">Aplicación: EFA Fitness</string>
+    <string name="about_version">Versión: 1.0.0</string>
+    <string name="about_purpose">Finalidad: gestionar actividades deportivas y consultar la ubicación actual.</string>
+    <string name="about_center">Centro educativo: EFA</string>
+    <string name="about_module">Módulo: Arquitecturas y Modelos para el Desarrollo Ágil</string>
+    <string name="about_back">Volver a Inicio</string>
+    <string name="home_logo_description">Icono de una pesa para EFA Fitness</string>
+</resources>
